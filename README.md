@@ -81,6 +81,7 @@
 - [Research Your Worth](career-advice/salary-negotiation/research-your-worth.md)
 - [Negotiation Scripts](career-advice/salary-negotiation/negotiation-scripts.md)
 - [Benefits to Consider](career-advice/salary-negotiation/benefits-to-consider.md)
+- [Job offer comparison calculator](https://secondsummit.ai/tools/offer-comparison/) - Compare two or three U.S. offers, separating first-year signing bonuses from recurring pay and adjusting for local prices.
 
 ## �� Community
 
